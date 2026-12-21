@@ -1,0 +1,5 @@
+@import "tailwindcss";
+html { scroll-behavior: smooth; }
+body { background: #0e0908; color: #f6eee9; font-family: Inter, Arial, sans-serif; }
+@keyframes slide { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; scroll-behavior: auto !important; } }
